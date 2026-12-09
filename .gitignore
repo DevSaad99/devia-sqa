@@ -1,0 +1,43 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/coverage/
+frontend/test-results/
+frontend/playwright-report/
+frontend/*.tsbuildinfo
+
+# Python
+.uv-cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+backend/.venv/
+backend/dist/
+backend/build/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Local application state
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Editors and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Original coursework attachment contains an identifier in its filename
+/assignment test case/*.docx
